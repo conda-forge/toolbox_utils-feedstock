@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: toolbox_utils
-  version: "5.7.4"
+  version: "5.8.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 9113e29d11cf048afe477be17bf5c4841da3cdee54fee65f638d5928b02307ba
+  sha256: 00799db7c83d226221dfcf6bca3c823f0e8ef376613caae5ad5dfb461008073b
 
 build:
   number: 0
